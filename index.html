@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<title>Semyon Tsebeniak — spontaneous application to Luni</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter:wght@400;450;500;600;700&display=swap" rel="stylesheet">
+
+<!-- ===================================================================== -->
+<!--  РЕДАКТИРУЙ ТОЛЬКО ЭТОТ БЛОК.                                          -->
+<!-- ===================================================================== -->
+<script>
+const PROFILE = {
+  name: "Semyon Tsebeniak",
+  role: "Senior User Acquisition Manager",
+  target: "Luni",
+  ghost: "pls hire me",                // фон. надпись (или "" чтобы убрать)
+  email: "simmensh2@gmail.com",
+  phone: "+33 7 58 03 20 81",
+  linkedin: "linkedin.com/in/semyon-tsebeniak-a92b351b4",
+  location: "Brittany, France · Bordeaux / Paris / Remote · eligible to work in France"
+};
+
+const CHAPTERS = [
+  { id:"intro", icon:"laptop", label:"Hello",
+    title:"Semyon Tsebeniak", sub:"Senior User Acquisition Manager",
+    chips:["Meta","TikTok","DSP","Google","AppsFlyer","Adjust"],
+    body:`Six years in performance marketing, scaling paid user acquisition to <b>$150k a month</b> across Meta, TikTok, DSP and Google in strictly moderated, high-LTV verticals. Full-cycle funnel work, heavy on measurement, real-UGC creative testing, and AI-assisted analytics and production. <b>Eligible to work in France — no sponsorship needed.</b>`
+  },
+  { id:"numbers", icon:"chart", label:"Numbers", title:"By the numbers",
+    counters:[
+      {v:6, cap:"years scaling paid user acquisition"},
+      {v:150, pre:"$", suf:"k", cap:"monthly ad spend, held to CAC · ROAS · LTV"},
+      {v:5000, fmt:"~", cap:"students I acquired end-to-end for my own online course — landing pages, payments and paid ads, the whole funnel"}
+    ],
+    // Чтобы вставить настоящие лого: замени {n,c} на свой SVG в .chan ниже (в buildBody).
+    channels:[
+      {n:"Meta", c:"#4d7cff"},
+      {n:"TikTok", c:"#ff5b8a"},
+      {n:"DSP", c:"#7c5cf5"},
+      {n:"Google", c:"#f4b400"}
+    ]},
+  { id:"why", icon:"compass", label:"Why Luni", title:"Why Luni",
+    body:`You're an independent, bootstrapped, <b>top-ten global app publisher</b> monetising consumer apps through US in-app subscriptions — and you run on data, experimentation and ownership. That's exactly the environment I've been moving toward on purpose: putting six years of hard-nosed paid UA into products built to be <i>kept</i>, on a team that ships fast and self-funds its ambition. The "see what one builder can do" spirit is already how I work — and your team page sums it up: always curious, always moving, "never say never." A spontaneous application felt like the only on-brand way to say hello.`
+  },
+  { id:"role", icon:"target", label:"The role", title:"What I'm looking for",
+    body:`A <b>User Acquisition / Performance Marketing</b> role owning paid growth across Meta, TikTok, DSP and Google — from creative strategy and measurement to scaling spend against real LTV. Comfortable post-ATT with SKAN signal, MMP attribution and incrementality. Open to <b>Bordeaux, Paris or remote</b>.`
+  },
+  { id:"work", icon:"timeline", label:"Experience", title:"Where I've done it",
+    timeline:[
+      {role:"Senior UA Manager", org:"Lucky Star Casino", when:"Dec 2024 — present",
+       pts:["Lead UA across Meta, TikTok and DSP for an in-house product","Scaled spend to $150k/mo while holding CAC, ROAS and LTV","Launched DSP campaigns to diversify traffic sources","Mentor junior UA specialists into independent roles"]},
+      {role:"Performance Marketing Specialist", org:"All-In Mediabuying", when:"May — Dec 2024",
+       pts:["Full-cycle Meta for Tier 1/2 (AU, CA, EU incl. France)","Engineered journeys across iOS, Android, PWA & direct-to-web","Up to $33k/mo net margin; $90k/mo budgets at strict ROI/CPA"]},
+      {role:"Senior UA Manager", org:"CatAffs", when:"Dec 2023 — May 2024",
+       pts:["Founding member of the in-house media-buying team","Worked with product to lift CR in new markets"]},
+      {role:"UA Manager", org:"EvoPlay", when:"Sep 2022 — Dec 2023",
+       pts:["Ran and scaled Meta for in-house products","Built custom chatbots to automate account management & retargeting"]},
+      {role:"Early media-buying roles", org:"Traffic Devils · Eltrafico · Topinad", when:"2020 — 2022", pts:[]}
+    ]},
+  { id:"skills", icon:"toolbox", label:"Stack", title:"What's in the toolkit",
+    groups:[
+      {h:"Platforms", v:"Meta · TikTok · DSP · Google"},
+      {h:"Measurement", v:"AppsFlyer · Adjust · Keitaro · Binom · GA · Power BI · Looker Studio · advanced Sheets"},
+      {h:"Creative", v:"Real UGC sourcing & testing · creative iteration at scale"},
+      {h:"Optimization", v:"A/B testing · funnel analysis · retention strategies"},
+      {h:"Automation", v:"AI-assisted internal workflows & messenger chatbots for retargeting and ops"},
+      {h:"AI / GenAI", v:"Data analysis · automating routine work · creative production"},
+      {h:"Editing", v:"Photoshop · DaVinci Resolve"}
+    ]},
+  { id:"builder", icon:"yarn", label:"Builder", title:"Owner by default",
+    body:`Entrepreneurial wiring: I've launched my own EdTech and e-commerce projects — including an online course I built end-to-end (landing pages, payments, chatbot, paid acquisition) to <b>~5,000 students</b>.<br><br>So I approach UA like an owner, not just a buyer: I care about the whole funnel and the unit economics behind it, I test real UGC and iterate fast, and I build my own tooling when the off-the-shelf stack falls short — including the page you're reading.`
+  },
+  { id:"letter", icon:"envelope", label:"Cover letter", letter:true, title:"The letter",
+    body:`<p>Hi Luni team,</p>
+    <p>I'm reaching out spontaneously — no open role pushed me here, your work did.</p>
+    <p>I'm a Senior UA Manager with six years buying paid acquisition at scale: $150k a month across Meta, TikTok, DSP and Google, in some of the most competitive, strictly moderated, high-LTV verticals there are. That world taught me the parts of mobile growth that actually move a subscription business — ruthless creative iteration with real UGC, honest measurement under ATT and SKAN, MMP attribution, incrementality, and respect for true LTV over vanity ROAS.</p>
+    <p>What pulls me toward Luni specifically: independent, bootstrapped into a top-ten global publisher, consumer apps monetised through US subscriptions, run on data and experimentation. The "see what one builder can do" spirit is already how I work — I build my own creative-generation and campaign-automation tooling, and I built this page over a weekend just to say hello.</p>
+    <p>Before media buying I built a business from zero: an online course — landing pages, payments, chatbot, paid acquisition across Meta / TikTok / Google, ~5,000 students. I think like an owner.</p>
+    <p>I'm in Brittany, eligible to work in France with no sponsorship, and happy in Bordeaux, Paris or remote. Even if UA isn't hiring right now, I'd love a conversation.</p>
+    <p class="sign">Talk soon,<br><b>Semyon Tsebeniak</b></p>`
+  }
+];
+</script>
+
+<style>
+:root{
+  --bg0:#140e19; --bg1:#221829;
+  --ink:#1d1626; --muted:#74708a;
+  --paper:#FBF6F1; --paper-2:#F3EBE6; --line:#ece2dd;
+  --violet:#8b6cff; --violet-d:#6d4ff0; --coral:#ff9d6b; --rose:#ec6f93;
+  --display:"Bricolage Grotesque", system-ui, sans-serif;
+  --body:"Inter", system-ui, -apple-system, sans-serif;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{font-family:var(--body); color:#fff; overflow:hidden; user-select:none; background:var(--bg0); -webkit-font-smoothing:antialiased}
+
+#stage{position:fixed; inset:0; overflow:hidden;
+  background:
+    radial-gradient(72% 58% at 50% 60%, rgba(173,98,74,.34), transparent 70%),
+    radial-gradient(90% 74% at 50% 48%, rgba(112,78,140,.5), transparent 72%),
+    linear-gradient(180deg,#140e19 0%, #221829 46%, #140e19 100%);}
+#scene{position:absolute; inset:0; z-index:2; cursor:grab; touch-action:none; display:block}
+#scene.grab{cursor:grabbing}
+#stage::after{content:""; position:absolute; inset:0; pointer-events:none; z-index:10;
+  background:radial-gradient(120% 100% at 50% 50%, transparent 56%, rgba(8,4,12,.62) 100%)}
+#grain{position:fixed; inset:0; z-index:11; pointer-events:none; opacity:.06; mix-blend-mode:overlay}
+
+#ghost{position:absolute; left:50%; top:30%; transform:translate(-50%,-50%); z-index:1;
+  font-family:var(--display); font-weight:700; letter-spacing:-.04em; font-size:clamp(80px,13vw,200px);
+  color:#fff; opacity:.12; white-space:nowrap; pointer-events:none}
+
+#tip{position:fixed; z-index:12; transform:translate(-50%,-128%); pointer-events:none; opacity:0;
+  transition:opacity .18s; font:600 12.5px var(--body); color:#fff; white-space:nowrap;
+  background:rgba(20,12,26,.82); backdrop-filter:blur(6px); padding:7px 13px; border-radius:999px;
+  box-shadow:0 10px 24px -10px rgba(0,0,0,.7)}
+#tip.on{opacity:1}
+
+#fallback{position:fixed; inset:0; z-index:5; display:none; place-items:center; text-align:center; padding:30px}
+#fallback p{max-width:420px; color:#e7ddf2; font-size:15px; line-height:1.6}
+
+/* ---- top UI ---- */
+.top{position:fixed; top:0; left:0; right:0; z-index:30; display:flex; justify-content:space-between; align-items:flex-start; padding:24px 30px; pointer-events:none}
+.id .nm{font-family:var(--display); font-weight:700; font-size:21px; letter-spacing:-.01em; line-height:1}
+.id .rl{font-size:12.5px; color:#c9c0d8; margin-top:5px}
+.id .ap{font-size:12.5px; color:#efe7ff; margin-top:2px}
+.id .ap b{color:var(--coral); font-weight:600}
+.hud{pointer-events:auto; display:flex; align-items:center; gap:13px; background:rgba(255,255,255,.07);
+  border:1px solid rgba(255,255,255,.1); backdrop-filter:blur(14px); padding:9px 12px 9px 16px; border-radius:999px}
+.hud .c{font:600 13px var(--body); white-space:nowrap}
+.hud .c b{color:var(--coral)}
+.hud .bar{width:104px; height:6px; border-radius:99px; background:rgba(255,255,255,.14); overflow:hidden}
+.hud .fl{height:100%; width:0%; border-radius:99px; background:linear-gradient(90deg,var(--violet),var(--coral)); transition:width .6s cubic-bezier(.2,.8,.25,1)}
+.hud .rs{border:0; background:none; cursor:pointer; color:#cfc8da; font:600 11px var(--body); padding:5px 7px; border-radius:8px}
+.hud .rs:hover{color:#fff; background:rgba(255,255,255,.1)}
+
+.hint{position:fixed; left:50%; bottom:28px; transform:translateX(-50%); z-index:30; pointer-events:none;
+  display:flex; align-items:center; gap:9px; color:#e7ddf2; font:500 13px var(--body);
+  background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.1); backdrop-filter:blur(10px);
+  padding:10px 18px; border-radius:999px; transition:opacity .6s,transform .6s}
+.hint.gone{opacity:0; transform:translate(-50%,10px)}
+.hint .a{animation:spin 3.4s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ---- drawer ---- */
+#scrim{position:fixed; inset:0; z-index:40; background:rgba(15,6,20,.55); backdrop-filter:blur(3px); opacity:0; pointer-events:none; transition:opacity .35s}
+#scrim.on{opacity:1; pointer-events:auto}
+#drawer{position:fixed; top:0; right:0; height:100%; width:min(480px,94vw); z-index:50; background:var(--paper); color:var(--ink);
+  transform:translateX(104%); transition:transform .5s cubic-bezier(.16,.84,.24,1); display:flex; flex-direction:column; box-shadow:-40px 0 90px -40px rgba(10,2,16,.8)}
+#drawer.on{transform:none}
+.dh{padding:34px 38px 4px; display:flex; justify-content:space-between; align-items:flex-start; gap:14px}
+.dh .eb{font:700 11px var(--body); letter-spacing:.18em; text-transform:uppercase; color:var(--violet-d)}
+.dh h2{font-family:var(--display); font-weight:700; font-size:32px; line-height:1.02; letter-spacing:-.02em; margin:9px 0 0}
+.dh .s2{font-size:13.5px; color:var(--muted); margin-top:6px}
+.dx{border:0; background:var(--paper-2); width:40px; height:40px; min-width:40px; border-radius:50%; cursor:pointer; color:var(--ink); font-size:16px; display:grid; place-items:center; transition:.2s}
+.dx:hover{background:#e8ddd6}
+.db{padding:18px 38px 30px; overflow-y:auto; font-size:15.5px; line-height:1.66; color:#403a4c}
+.db b{color:var(--ink); font-weight:600}
+.db p{margin:0 0 14px}
+.db p.sign{margin-top:20px}
+.chips{display:flex; flex-wrap:wrap; gap:7px; margin:2px 0 18px}
+.chips span{font:600 12px var(--body); background:#f1e7f4; color:var(--violet-d); padding:6px 11px; border-radius:99px}
+.nums{display:flex; flex-direction:column}
+.nums .row{padding:16px 0; border-bottom:1px solid var(--line); opacity:0; transform:translateY(8px); transition:.5s cubic-bezier(.2,.8,.25,1)}
+.nums .row.in{opacity:1; transform:none}
+.nums .big{font-family:var(--display); font-weight:700; font-size:34px; line-height:1; letter-spacing:-.02em;
+  background:linear-gradient(92deg,var(--violet-d),var(--coral)); -webkit-background-clip:text; background-clip:text; color:transparent}
+.nums .cap{font-size:13.5px; color:var(--muted); margin-top:7px}
+.tl{position:relative; padding-left:22px}
+.tl::before{content:""; position:absolute; left:5px; top:6px; bottom:6px; width:2px; background:var(--line)}
+.tl .it{position:relative; padding:0 0 22px; opacity:0; transform:translateX(8px); transition:.5s cubic-bezier(.2,.8,.25,1)}
+.tl .it.in{opacity:1; transform:none}
+.tl .it::before{content:""; position:absolute; left:-21px; top:5px; width:11px; height:11px; border-radius:50%; background:var(--paper); border:2.5px solid var(--violet)}
+.tl .rl{font-family:var(--display); font-weight:700; font-size:16.5px; letter-spacing:-.01em}
+.tl .rl em{font-style:normal; color:var(--violet-d)}
+.tl .wh{font-size:12px; color:var(--muted); margin:2px 0 8px}
+.tl ul{margin:0; padding-left:17px; font-size:13.8px; line-height:1.55; color:#4a4456}
+.tl li{margin:0 0 3px}
+.sk{display:flex; flex-direction:column}
+.sk .g{padding:13px 0; border-bottom:1px solid var(--line); display:grid; grid-template-columns:96px 1fr; gap:14px; align-items:baseline; opacity:0; transform:translateY(8px); transition:.45s cubic-bezier(.2,.8,.25,1)}
+.sk .g.in{opacity:1; transform:none}
+.sk .h{font:700 12px var(--body); letter-spacing:.04em; text-transform:uppercase; color:var(--violet-d)}
+.sk .v{font-size:14px; line-height:1.5; color:#403a4c}
+.letterbox{background:#fff; border:1px solid var(--line); border-radius:16px; padding:24px 26px; font-size:14.5px; line-height:1.62; box-shadow:0 14px 40px -28px rgba(60,20,70,.5)}
+.chanwrap{margin-top:24px; opacity:0; transform:translateY(8px); transition:.5s cubic-bezier(.2,.8,.25,1)}
+.chanwrap.in{opacity:1; transform:none}
+.chanh{font:700 11px var(--body); letter-spacing:.14em; text-transform:uppercase; color:var(--muted); margin-bottom:12px}
+.chan{display:flex; flex-wrap:wrap; gap:9px}
+.chan span{display:inline-flex; align-items:center; gap:9px; font:600 14px var(--body); color:var(--ink);
+  background:#fff; border:1px solid var(--line); padding:10px 15px; border-radius:12px; box-shadow:0 8px 20px -16px rgba(60,20,70,.45)}
+.chan i{width:10px; height:10px; border-radius:50%; display:inline-block; flex:none}
+.df{padding:0 38px 32px; margin-top:auto}
+.next{width:100%; border:0; cursor:pointer; background:var(--ink); color:#fff; font:600 15px var(--body); padding:15px; border-radius:14px; transition:.22s; display:flex; justify-content:center; align-items:center; gap:9px}
+.next:hover{background:var(--violet-d)}
+
+/* ---- finale ---- */
+#finale{position:fixed; inset:0; z-index:60; display:none; place-items:center; padding:24px}
+#finale.on{display:grid}
+#finale .veil{position:absolute; inset:0; background:rgba(12,4,18,.6); backdrop-filter:blur(6px)}
+.fc{position:relative; background:var(--paper); color:var(--ink); border-radius:26px; padding:46px 42px 38px; max-width:470px; width:100%; text-align:center; box-shadow:0 60px 140px -50px rgba(0,0,0,.8); animation:pop .55s cubic-bezier(.2,1.3,.4,1)}
+@keyframes pop{from{transform:scale(.86) translateY(22px); opacity:0}to{transform:none; opacity:1}}
+.fc .k{font:700 11px var(--body); letter-spacing:.18em; text-transform:uppercase; color:var(--coral)}
+.fc h2{font-family:var(--display); font-weight:700; font-size:33px; letter-spacing:-.02em; margin:11px 0 8px; line-height:1.04}
+.fc>p{color:var(--muted); font-size:14.5px; line-height:1.55; margin:0 0 22px}
+.ct{display:flex; flex-direction:column; gap:9px; text-align:left}
+.ct a,.ct span{display:flex; gap:13px; align-items:center; padding:13px 16px; border-radius:13px; background:var(--paper-2); color:var(--ink); text-decoration:none; font-weight:600; font-size:14px}
+.ct a:hover{background:#ece0f0}
+.ct em{font-style:normal; min-width:72px; color:var(--violet-d); font-weight:700; font-size:11px; letter-spacing:.06em; text-transform:uppercase}
+.fc .ps{font-size:12px; color:var(--muted); margin:20px 0 0}
+.fx{position:absolute; top:14px; right:16px; border:0; background:none; cursor:pointer; color:var(--muted); font-size:20px}
+#confetti{position:fixed; inset:0; z-index:59; pointer-events:none; display:none}
+
+@media (max-width:580px){
+  .top{padding:16px 18px} .id .nm{font-size:18px}
+  .hud{padding:7px 10px 7px 13px; gap:9px} .hud .bar{width:66px} .hud .rs{display:none}
+  #drawer{width:100vw} .dh{padding:26px 24px 4px} .db{padding:14px 24px 26px} .df{padding:0 24px 26px}
+  .dh h2{font-size:27px} .fc{padding:36px 26px 30px}
+}
+@media (prefers-reduced-motion:reduce){ .fc,.hint .a{animation:none} }
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="id">
+    <div class="nm" id="nm"></div>
+    <div class="rl" id="rl"></div>
+    <div class="ap">spontaneous application → <b id="tg"></b></div>
+  </div>
+  <div class="hud">
+    <div class="c"><b id="cnt">0</b> / <span id="tot">8</span> explored</div>
+    <div class="bar"><div class="fl" id="fl"></div></div>
+    <button class="rs" id="rs">reset</button>
+  </div>
+</div>
+
+<div id="stage">
+  <div id="ghost"></div>
+  <canvas id="scene"></canvas>
+  <div id="fallback"><p>This page needs an internet connection the first time, to load its 3D engine. Open it online (or host it) and the scene will appear.</p></div>
+</div>
+
+<div id="tip"></div>
+
+<svg id="grain" xmlns="http://www.w3.org/2000/svg"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg>
+
+<div class="hint" id="hint"><span class="a">⟲</span> Drag to orbit · click an object</div>
+
+<div id="scrim"></div>
+<aside id="drawer" role="dialog" aria-modal="true" aria-labelledby="dt">
+  <div class="dh"><div><div class="eb" id="deb"></div><h2 id="dt"></h2><div class="s2" id="ds2"></div></div>
+    <button class="dx" id="dxBtn" aria-label="Close">✕</button></div>
+  <div class="db" id="dbody"></div>
+  <div class="df"><button class="next" id="dnext">Next station →</button></div>
+</aside>
+
+<div id="finale">
+  <div class="veil"></div>
+  <div class="fc"><button class="fx" id="fxBtn" aria-label="Close">✕</button>
+    <div class="k">You explored everything</div>
+    <h2>Let's build something.</h2>
+    <p>That's the whole story. If any of it landed, I'd love a conversation — UA role open or not.</p>
+    <div class="ct" id="ct"></div>
+    <p class="ps">Designed by myself. Inspired by Luni Career site.</p>
+  </div>
+</div>
+<canvas id="confetti"></canvas>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+/* ====================== fill text ====================== */
+document.getElementById('nm').textContent=PROFILE.name;
+document.getElementById('rl').textContent=PROFILE.role;
+document.getElementById('tg').textContent=PROFILE.target;
+document.getElementById('ghost').textContent=PROFILE.ghost||'';
+document.getElementById('tot').textContent=CHAPTERS.length;
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const seen=new Set();
+let finaleReady=false, finaleShown=false;
+
+/* ====================== 3D scene ====================== */
+let scene,camera,renderer,raycaster,island,group,hoverObj=null;
+const objs=[];                       // {group, index}
+const COL={ violet:0x7c5cf5, violetD:0x5836d6, coral:0xff8a4d, rose:0xe8527e,
+  cream:0xffe2c2, paper:0xf7ecdf, blue:0x76aaf3, dark:0x3a2a52, gold:0xe2b85a, mint:0xb8e0c2 };
+
+function clay(c,rough){ return new THREE.MeshStandardMaterial({color:c, roughness:rough==null?0.55:rough, metalness:0.0}); }
+function mesh(geo,m,cast){ const x=new THREE.Mesh(geo,m); x.castShadow=cast!==false; x.receiveShadow=true; return x; }
+
+/* ---- object builders (return THREE.Group, base ~ y=0) ---- */
+const BUILD={
+  laptop(){ const g=new THREE.Group();
+    const base=mesh(new THREE.BoxGeometry(1.5,0.16,1.0), clay(COL.violet)); base.position.y=0.08; g.add(base);
+    const screen=mesh(new THREE.BoxGeometry(1.5,1.0,0.1), clay(COL.violetD)); 
+    const sg=new THREE.Group(); sg.position.set(0,0.15,-0.5); screen.position.y=0.5; sg.add(screen);
+    const face=mesh(new THREE.PlaneGeometry(1.32,0.82), clay(COL.paper,0.9), false); face.position.set(0,0.5,0.06); sg.add(face);
+    sg.rotation.x=-0.42; g.add(sg);
+    const key=mesh(new THREE.BoxGeometry(1.2,0.03,0.7), clay(COL.cream)); key.position.set(0,0.17,0.06); g.add(key);
+    return g; },
+  chart(){ const g=new THREE.Group(); const hs=[0.7,1.15,1.7], cs=[COL.coral,COL.violet,COL.coral];
+    hs.forEach((h,i)=>{ const b=mesh(new THREE.BoxGeometry(0.42,h,0.42), clay(cs[i])); b.position.set((i-1)*0.6,h/2,0); g.add(b); });
+    return g; },
+  compass(){ const g=new THREE.Group();
+    const ball=mesh(new THREE.SphereGeometry(0.72,40,40), clay(COL.blue)); ball.position.y=0.9; g.add(ball);
+    const ring=mesh(new THREE.TorusGeometry(1.0,0.07,20,60), clay(COL.violetD)); ring.position.y=0.9; ring.rotation.x=1.15; ring.rotation.y=0.3; g.add(ring);
+    const cap=mesh(new THREE.SphereGeometry(0.2,24,24), clay(COL.cream)); cap.position.set(-0.28,1.15,0.42); cap.scale.set(1,1,0.6); g.add(cap);
+    return g; },
+  target(){ const g=new THREE.Group();
+    const r=[[0.85,COL.cream],[0.58,COL.coral],[0.3,COL.violetD]];
+    r.forEach((d,i)=>{ const c=mesh(new THREE.CylinderGeometry(d[0],d[0],0.16,48), clay(d[1])); c.position.y=0.08+i*0.07; g.add(c); });
+    const dart=mesh(new THREE.ConeGeometry(0.12,0.5,18), clay(COL.violet)); dart.position.set(0.05,0.7,0.05); dart.rotation.z=0.5; dart.rotation.x=0.5; g.add(dart);
+    return g; },
+  timeline(){ const g=new THREE.Group();
+    const card=mesh(new THREE.BoxGeometry(1.2,1.55,0.12), clay(COL.paper)); card.position.y=0.85; g.add(card);
+    const top=mesh(new THREE.BoxGeometry(1.2,0.26,0.13), clay(COL.violet)); top.position.set(0,1.49,0.005); g.add(top);
+    const dotc=[COL.coral,COL.violetD,COL.rose];
+    for(let i=0;i<3;i++){ const d=mesh(new THREE.SphereGeometry(0.09,20,20), clay(dotc[i])); d.position.set(-0.38,1.1-i*0.33,0.08); g.add(d);
+      const ln=mesh(new THREE.BoxGeometry(0.55,0.07,0.04), clay(0xe3d4e0)); ln.position.set(0.05,1.1-i*0.33,0.08); g.add(ln); }
+    return g; },
+  toolbox(){ const g=new THREE.Group();
+    const body=mesh(new THREE.BoxGeometry(1.5,0.78,0.92), clay(COL.violet)); body.position.y=0.5; g.add(body);
+    const lid=mesh(new THREE.BoxGeometry(1.55,0.16,0.97), clay(COL.violetD)); lid.position.y=0.92; g.add(lid);
+    const h=mesh(new THREE.TorusGeometry(0.3,0.06,16,40,Math.PI), clay(COL.coral)); h.position.y=1.0; g.add(h);
+    const latch=mesh(new THREE.BoxGeometry(0.26,0.22,0.05), clay(COL.cream)); latch.position.set(0,0.55,0.49); g.add(latch);
+    return g; },
+  yarn(){ const g=new THREE.Group();
+    const ball=mesh(new THREE.SphereGeometry(0.78,44,44), clay(COL.rose)); ball.position.y=0.82; g.add(ball);
+    [[0.4,0.5,0],[1.1,0.2,0.6],[0.7,1.0,0.3]].forEach(r=>{ const t=mesh(new THREE.TorusGeometry(0.78,0.05,14,60), clay(0xf6a9c6,0.5)); t.position.y=0.82; t.rotation.set(r[0],r[1],r[2]); g.add(t); });
+    const ndl=mesh(new THREE.CylinderGeometry(0.035,0.035,1.3,12), clay(COL.gold)); ndl.position.set(0.5,1.2,0.2); ndl.rotation.z=-0.7; g.add(ndl);
+    return g; },
+  envelope(){ const g=new THREE.Group();
+    const body=mesh(new THREE.BoxGeometry(1.55,1.05,0.16), clay(COL.paper)); body.position.y=0.7; g.add(body);
+    const flap=mesh(new THREE.ConeGeometry(0.82,0.6,3), clay(0xefe2ef)); flap.position.set(0,1.15,0.06); flap.rotation.set(Math.PI/2,0,Math.PI); flap.scale.set(1.34,1,0.5); g.add(flap);
+    const seal=mesh(new THREE.SphereGeometry(0.2,28,28), clay(COL.rose)); seal.position.set(0,0.62,0.12); seal.scale.set(1,1,0.55); g.add(seal);
+    return g; }
+};
+const POS3D={ intro:[-3.0,0.8], numbers:[-0.6,-2.7], why:[2.9,-1.1], role:[0.5,0.6],
+  work:[-3.2,-1.8], skills:[3.2,1.6], builder:[1.3,2.7], letter:[-1.7,2.5] };
+
+function initScene(){
+  if(!window.THREE){ document.getElementById('fallback').style.display='grid'; document.getElementById('scene').style.display='none'; return false; }
+  const cv=document.getElementById('scene');
+  renderer=new THREE.WebGLRenderer({canvas:cv, antialias:true, alpha:true});
+  renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+  renderer.shadowMap.enabled=true; renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+  renderer.toneMapping=THREE.ACESFilmicToneMapping; renderer.toneMappingExposure=1.0;
+  renderer.outputEncoding=THREE.sRGBEncoding;
+  scene=new THREE.Scene();
+  camera=new THREE.PerspectiveCamera(34, innerWidth/innerHeight, 0.1, 100);
+
+  // lights
+  scene.add(new THREE.HemisphereLight(0xffe9d6, 0x241634, 0.40));
+  const key=new THREE.DirectionalLight(0xffe0bf, 1.75); key.position.set(-6,9,5); key.castShadow=true;
+  key.shadow.mapSize.set(2048,2048); key.shadow.radius=7; key.shadow.bias=-0.0005;
+  const s=key.shadow.camera; s.near=1; s.far=40; s.left=-9; s.right=9; s.top=9; s.bottom=-9; scene.add(key);
+  const fill=new THREE.DirectionalLight(0x8b6fd0, 0.30); fill.position.set(7,4,-3); scene.add(fill);
+  const rim=new THREE.DirectionalLight(0xbcd0ff, 0.85); rim.position.set(0,5,-9); scene.add(rim);
+  const warm=new THREE.PointLight(0xffac6e, 0.55, 30); warm.position.set(0,2,6); scene.add(warm);
+
+  // island
+  group=new THREE.Group(); scene.add(group);
+  const top=mesh(new THREE.CylinderGeometry(5.5,5.5,0.5,80), clay(0x0e3530,0.94)); top.position.y=-0.25; group.add(top);
+  const side=mesh(new THREE.CylinderGeometry(5.5,5.2,0.7,80), clay(0x06201c,0.96)); side.position.y=-0.7; group.add(side);
+  island=top;
+
+  // objects
+  CHAPTERS.forEach((ch,i)=>{ const o=BUILD[ch.icon](); const p=POS3D[ch.id]||[0,0];
+    o.position.set(p[0],0,p[1]); o.userData={index:i, base:0, ph:i*0.8}; group.add(o); objs.push(o); ch._obj=o; });
+
+  raycaster=new THREE.Raycaster();
+  resize(); window.addEventListener('resize',resize);
+  animate(); return true;
+}
+function resize(){ camera.aspect=innerWidth/innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth,innerHeight); }
+
+/* ---- orbit ---- */
+let az=0.6, phi=0.92, azV=0, idle=0;
+const R=15.5, TARGET=new THREE.Vector3(0,0.5,0);
+function camUpdate(){
+  phi=Math.max(0.62, Math.min(1.16, phi));
+  camera.position.set(TARGET.x+R*Math.sin(phi)*Math.sin(az), TARGET.y+R*Math.cos(phi), TARGET.z+R*Math.sin(phi)*Math.cos(az));
+  camera.lookAt(TARGET);
+}
+
+let down=false, moved=0, lx=0, ly=0, pid=null;
+const cv=document.getElementById('scene');
+cv.addEventListener('pointerdown',e=>{ down=true; moved=0; lx=e.clientX; ly=e.clientY; azV=0; idle=0; pid=e.pointerId; cv.classList.add('grab'); });
+window.addEventListener('pointermove',e=>{
+  if(down){ const dx=e.clientX-lx, dy=e.clientY-ly; moved+=Math.abs(dx)+Math.abs(dy);
+    az-=dx*0.006; phi-=dy*0.005; azV=-dx*0.006; lx=e.clientX; ly=e.clientY; if(moved>6) hideHint(); }
+  else hover(e);
+});
+window.addEventListener('pointerup',e=>{
+  if(!down) return; down=false; cv.classList.remove('grab');
+  if(moved<7){ click(e); }
+});
+
+function ndc(e){ return {x:(e.clientX/innerWidth)*2-1, y:-(e.clientY/innerHeight)*2+1}; }
+function pick(e){ const p=ndc(e); raycaster.setFromCamera(p,camera);
+  const hits=raycaster.intersectObjects(objs,true);
+  if(!hits.length) return null; let o=hits[0].object; while(o && o.userData.index===undefined) o=o.parent; return o; }
+function hover(e){ if(!renderer) return; const o=pick(e);
+  if(o!==hoverObj){ hoverObj=o; cv.style.cursor=o?'pointer':'grab'; }
+  const tip=document.getElementById('tip');
+  if(o){ tip.textContent=CHAPTERS[o.userData.index].label; tip.classList.add('on'); }
+  else tip.classList.remove('on'); }
+function click(e){ const o=pick(e); if(o) openCh(o.userData.index); }
+
+/* ---- animate ---- */
+let t0=performance.now();
+function animate(){
+  requestAnimationFrame(animate);
+  const t=(performance.now()-t0)/1000;
+  // inertia + idle drift
+  if(!down){ az+=azV; azV*=0.94; idle+=1/60; if(idle>2.5) az+=0.0016; }
+  camUpdate();
+  // float + hover pop
+  objs.forEach(o=>{ const u=o.userData; const tgt=(o===hoverObj?1.12:1);
+    o.scale.x+=(tgt-o.scale.x)*0.15; o.scale.y=o.scale.z=o.scale.x;
+    o.position.y=u.base + (reduce?0:Math.sin(t*0.9+u.ph)*0.12) + (o===hoverObj?0.18:0); });
+  // tooltip follow
+  if(hoverObj){ const v=new THREE.Vector3(); hoverObj.getWorldPosition(v); v.y+=1.4; v.project(camera);
+    const tip=document.getElementById('tip'); tip.style.left=((v.x*0.5+0.5)*innerWidth)+'px'; tip.style.top=((-v.y*0.5+0.5)*innerHeight)+'px'; }
+  renderer.render(scene,camera);
+}
+
+/* ====================== hint ====================== */
+let hg=false; function hideHint(){ if(hg)return; hg=true; document.getElementById('hint').classList.add('gone'); }
+setTimeout(hideHint,9000);
+
+/* ====================== drawer ====================== */
+const drawer=document.getElementById('drawer'), scrim=document.getElementById('scrim'), dbody=document.getElementById('dbody');
+const ARROW='<svg viewBox="0 0 24 24" width="16" height="16" fill="none"><path d="M5 12h13M13 6l6 6-6 6" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+let cur=-1;
+function openCh(i){ cur=i; const ch=CHAPTERS[i];
+  document.getElementById('deb').textContent=ch.label;
+  document.getElementById('dt').textContent=ch.title;
+  const s2=document.getElementById('ds2'); s2.textContent=ch.sub||''; s2.style.display=ch.sub?'block':'none';
+  dbody.innerHTML=buildBody(ch); dbody.scrollTop=0;
+  drawer.classList.add('on'); scrim.classList.add('on'); document.getElementById('dxBtn').focus();
+  requestAnimationFrame(()=>animateBody(ch));
+  if(!seen.has(i)){ seen.add(i); progress(); }
+  updateNextBtn();
+}
+function buildBody(ch){ let h='';
+  if(ch.chips) h+=`<div class="chips">${ch.chips.map(c=>`<span>${c}</span>`).join('')}</div>`;
+  if(ch.body) h+= ch.letter?`<div class="letterbox">${ch.body}</div>`:`<div>${ch.body}</div>`;
+  if(ch.counters){ h+='<div class="nums">'+ch.counters.map(c=>`<div class="row"><div class="big" data-v="${c.v}" data-pre="${c.pre||''}" data-suf="${c.suf||''}" data-fmt="${c.fmt||''}">${c.pre||''}0${c.suf||''}</div><div class="cap">${c.cap}</div></div>`).join('')+'</div>'; }
+  if(ch.channels){ h+='<div class="chanwrap"><div class="chanh">Channels I run</div><div class="chan">'+ch.channels.map(c=>`<span><i style="background:${c.c}"></i>${c.n}</span>`).join('')+'</div></div>'; }
+  if(ch.timeline){ h+='<div class="tl">'+ch.timeline.map(t=>`<div class="it"><div class="rl">${t.role} · <em>${t.org}</em></div><div class="wh">${t.when}</div>${t.pts.length?'<ul>'+t.pts.map(p=>`<li>${p}</li>`).join('')+'</ul>':''}</div>`).join('')+'</div>'; }
+  if(ch.groups){ h+='<div class="sk">'+ch.groups.map(g=>`<div class="g"><div class="h">${g.h}</div><div class="v">${g.v}</div></div>`).join('')+'</div>'; }
+  return h;
+}
+function animateBody(ch){ dbody.querySelectorAll('.nums .row,.tl .it,.sk .g,.chanwrap').forEach((r,i)=>setTimeout(()=>r.classList.add('in'),90+i*80));
+  if(ch.counters) dbody.querySelectorAll('.big').forEach((el,i)=>setTimeout(()=>countUp(el),200+i*80)); }
+function countUp(el){ if(reduce){ render(el,+el.dataset.v); return; } const to=+el.dataset.v, dur=900, s=performance.now();
+  (function st(t){ const k=Math.min(1,(t-s)/dur), e=1-Math.pow(1-k,3); render(el,Math.round(to*e)); if(k<1) requestAnimationFrame(st); })(s); }
+function render(el,n){ const v=n>=1000?(n/1000).toFixed(n%1000?1:0)+'k':n; el.textContent=(el.dataset.fmt||'')+(el.dataset.pre||'')+v+(el.dataset.suf||''); }
+function closeDr(){ drawer.classList.remove('on'); scrim.classList.remove('on');
+  if(finaleReady && !finaleShown){ finaleShown=true; setTimeout(finale,430); } }
+document.getElementById('dxBtn').onclick=closeDr; scrim.onclick=closeDr;
+const dnext=document.getElementById('dnext');
+function updateNextBtn(){
+  if(seen.size===CHAPTERS.length){
+    dnext.innerHTML="Let's talk "+ARROW;
+    dnext.onclick=()=>{ if(!finaleShown){ finaleShown=true; finale(); } };
+  } else {
+    dnext.innerHTML='Next station '+ARROW;
+    dnext.onclick=()=>openCh((cur+1)%CHAPTERS.length);
+  }
+}
+updateNextBtn();
+document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ closeDr(); document.getElementById('finale').classList.remove('on'); } });
+
+/* ====================== progress + finale ====================== */
+function progress(){ document.getElementById('cnt').textContent=seen.size;
+  document.getElementById('fl').style.width=(seen.size/CHAPTERS.length*100)+'%';
+  if(seen.size===CHAPTERS.length) finaleReady=true; }
+function finale(){ closeDr();
+  document.getElementById('ct').innerHTML=`
+    <a href="mailto:${PROFILE.email}"><em>Email</em>${PROFILE.email}</a>
+    <a href="https://${PROFILE.linkedin}" target="_blank" rel="noopener"><em>LinkedIn</em>${PROFILE.linkedin}</a>
+    <a href="tel:${PROFILE.phone.replace(/\s/g,'')}"><em>Phone</em>${PROFILE.phone}</a>
+    <span><em>Based</em>${PROFILE.location}</span>`;
+  document.getElementById('finale').classList.add('on'); confetti(); }
+document.getElementById('fxBtn').onclick=()=>document.getElementById('finale').classList.remove('on');
+document.getElementById('rs').onclick=()=>{ seen.clear(); finaleReady=false; finaleShown=false; progress(); document.getElementById('finale').classList.remove('on'); closeDr(); };
+
+/* ====================== confetti ====================== */
+function confetti(){ if(reduce) return; const c=document.getElementById('confetti'), x=c.getContext('2d');
+  c.style.display='block'; c.width=innerWidth; c.height=innerHeight;
+  const cols=[0x8b6cff,0xff9d6b,0xec6f93,0xa7d2ff,0x6d4ff0,0xffffff].map(n=>'#'+n.toString(16).padStart(6,'0')); const P=[];
+  for(let i=0;i<170;i++)P.push({x:innerWidth/2+(Math.random()-.5)*220,y:innerHeight*.42,vx:(Math.random()-.5)*12,vy:Math.random()*-15-4,g:.34+Math.random()*.1,s:6+Math.random()*7,r:Math.random()*6,vr:(Math.random()-.5)*.4,c:cols[i%cols.length]});
+  let t=0;(function loop(){ x.clearRect(0,0,c.width,c.height); t++;
+    P.forEach(p=>{ p.vy+=p.g; p.x+=p.vx; p.y+=p.vy; p.r+=p.vr; x.save(); x.translate(p.x,p.y); x.rotate(p.r); x.fillStyle=p.c; x.fillRect(-p.s/2,-p.s/2,p.s,p.s*.6); x.restore(); });
+    if(t<170) requestAnimationFrame(loop); else c.style.display='none'; })(); }
+
+/* ====================== go ====================== */
+initScene();
+</script>
+</body>
+</html>
